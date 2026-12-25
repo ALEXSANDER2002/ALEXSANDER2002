@@ -11,6 +11,7 @@
     <a href="https://github.com/ALEXSANDER2002?tab=repositories" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
+    <img src="https://img.shields.io/github/followers/ALEXSANDER2002?label=Seguidores&style=for-the-badge&color=1f6feb" alt="Seguidores" />
   </p>
 
 </div>
@@ -41,17 +42,36 @@ Gosto de futebol, animes, filmes e jogos, e uso o GitHub para publicar projetos 
 
 ## Projetos em Destaque
 
-| Projeto | Descrição | Linguagem | Links |
-| :--- | :--- | :---: | :---: |
-| **[restaurante-universitario](https://github.com/ALEXSANDER2002/restaurante-universitario)** | Sistema de gestão de tickets do Restaurante Universitário da UNIFESSPA, com NFC e RFID. | `HTML` | [Código](https://github.com/ALEXSANDER2002/restaurante-universitario) · [Demo](https://alexsander2002.github.io/restaurante-universitario/) |
-| **[canaa](https://github.com/ALEXSANDER2002/canaa)** | Aplicação web desenvolvida em TypeScript. | `TypeScript` | [Código](https://github.com/ALEXSANDER2002/canaa) |
-| **[restaurant](https://github.com/ALEXSANDER2002/restaurant)** | Sistema web para restaurante em TypeScript. | `TypeScript` | [Código](https://github.com/ALEXSANDER2002/restaurant) |
-| **[caenc](https://github.com/ALEXSANDER2002/caenc)** | Projeto do Centro Acadêmico de Engenharia da Computação (CAENC). | `TypeScript` | [Código](https://github.com/ALEXSANDER2002/caenc) |
-| **[Projeto_Octa](https://github.com/ALEXSANDER2002/Projeto_Octa)** | Aplicação web feita com EJS. | `EJS` | [Código](https://github.com/ALEXSANDER2002/Projeto_Octa) |
+<div align="center">
 
-## Estatísticas e Atividade
+  <a href="https://github.com/ALEXSANDER2002/restaurante-universitario">
+    <img height="125" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=restaurante-universitario&theme=tokyonight&hide_border=true" alt="restaurante-universitario" />
+  </a>
+  <a href="https://github.com/ALEXSANDER2002/canaa">
+    <img height="125" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=canaa&theme=tokyonight&hide_border=true" alt="canaa" />
+  </a>
+
+  <a href="https://github.com/ALEXSANDER2002/restaurant">
+    <img height="125" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=restaurant&theme=tokyonight&hide_border=true" alt="restaurant" />
+  </a>
+  <a href="https://github.com/ALEXSANDER2002/caenc">
+    <img height="125" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=caenc&theme=tokyonight&hide_border=true" alt="caenc" />
+  </a>
+
+  <br />
+
+  <sub>Demo online: <a href="https://alexsander2002.github.io/restaurante-universitario/">restaurante-universitario (GitHub Pages)</a></sub>
+
+</div>
+
+## Estatísticas do GitHub
 
 <div align="center">
+
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=ALEXSANDER2002&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ALEXSANDER2002&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+
+  <br />
 
   <a href="https://github.com/ALEXSANDER2002">
     <img src="https://streak-stats.demolab.com?user=ALEXSANDER2002&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
@@ -65,6 +85,12 @@ Gosto de futebol, animes, filmes e jogos, e uso o GitHub para publicar projetos 
     <img alt="Gráfico de contribuições de ALEXSANDER2002" src="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake.svg" />
   </picture>
 
+</div>
+
+## Frase do Dia
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Citação de programação" />
 </div>
 
 <div align="center">
