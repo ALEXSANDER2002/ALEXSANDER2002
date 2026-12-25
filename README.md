@@ -5,11 +5,21 @@
   [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=4000&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Engenharia+da+Computa%C3%A7%C3%A3o+%40+UNIFESSPA;Desenvolvedor+Full+Stack+em+Marab%C3%A1%2C+PA;TypeScript+%7C+Next.js+%7C+React+Native+%7C+Node.js)](https://github.com/ALEXSANDER2002)
 
   <p>
+    <img src="https://komarev.com/ghpvc/?username=ALEXSANDER2002&label=Visitas&color=1f6feb&style=flat-square" alt="Visitas no perfil" />
+    &nbsp;
     <img src="https://img.shields.io/github/followers/ALEXSANDER2002?label=Seguidores&style=flat-square&color=1f6feb&logo=github" alt="Seguidores no GitHub" />
     &nbsp;
     <img src="https://img.shields.io/badge/Marab%C3%A1%2C%20PA-Brasil-2ea043?style=flat-square&logo=googlemaps&logoColor=white" alt="Marabá, PA, Brasil" />
     &nbsp;
     <img src="https://img.shields.io/badge/UNIFESSPA-Engenharia%20da%20Computa%C3%A7%C3%A3o-0d1117?style=flat-square" alt="UNIFESSPA Engenharia da Computação" />
+  </p>
+
+  <p>
+    <a href="#sobre-mim">Sobre</a> ·
+    <a href="#redes-sociais-e-contato">Redes Sociais</a> ·
+    <a href="#tecnologias-e-ferramentas">Tecnologias</a> ·
+    <a href="#projetos-em-destaque">Projetos</a> ·
+    <a href="#estat%C3%ADsticas-e-atividade">Estatísticas</a>
   </p>
 
 </div>
@@ -64,25 +74,61 @@ Sou **Alexsander Carvalho**, estudante de **Engenharia da Computação na UNIFES
 
 <div align="center">
 
-  <a href="https://github.com/ALEXSANDER2002/restaurante-universitario">
-    <img height="125" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=restaurante-universitario&theme=tokyonight&hide_border=true" alt="restaurante-universitario" />
-  </a>
-  <a href="https://github.com/ALEXSANDER2002/canaa">
-    <img height="125" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=canaa&theme=tokyonight&hide_border=true" alt="canaa" />
-  </a>
-
-  <a href="https://github.com/ALEXSANDER2002/restaurant">
-    <img height="125" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=restaurant&theme=tokyonight&hide_border=true" alt="restaurant" />
-  </a>
-  <a href="https://github.com/ALEXSANDER2002/caenc">
-    <img height="125" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=caenc&theme=tokyonight&hide_border=true" alt="caenc" />
-  </a>
-
-  <br />
-
-  <sub>Demo online: <a href="https://alexsander2002.github.io/restaurante-universitario/">restaurante-universitario (GitHub Pages)</a></sub>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/ALEXSANDER2002/restaurante-universitario">
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=restaurante-universitario&theme=tokyonight&hide_border=true" alt="restaurante-universitario" />
+      </a>
+      <br />
+      <a href="https://alexsander2002.github.io/restaurante-universitario/" target="_blank">
+        <img src="https://img.shields.io/badge/Demo_Online-GitHub_Pages-2ea043?style=flat-square&logo=githubpages&logoColor=white" alt="Demo restaurante-universitario" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/ALEXSANDER2002/canaa">
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=canaa&theme=tokyonight&hide_border=true" alt="canaa" />
+      </a>
+      <br />
+      <a href="https://canaa-zeta.vercel.app" target="_blank">
+        <img src="https://img.shields.io/badge/Demo_Online-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Demo canaa" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/ALEXSANDER2002/restaurant">
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=restaurant&theme=tokyonight&hide_border=true" alt="restaurant" />
+      </a>
+      <br />
+      <a href="https://restaurant-opal-tau.vercel.app" target="_blank">
+        <img src="https://img.shields.io/badge/Demo_Online-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Demo restaurant" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/ALEXSANDER2002/caenc">
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=caenc&theme=tokyonight&hide_border=true" alt="caenc" />
+      </a>
+      <br />
+      <a href="https://caenc.vercel.app" target="_blank">
+        <img src="https://img.shields.io/badge/Demo_Online-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Demo caenc" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
+
+<details>
+  <summary><b>Ver mais projetos públicos</b></summary>
+  <br />
+
+  - **[Projeto_Octa](https://github.com/ALEXSANDER2002/Projeto_Octa)**: aplicação web desenvolvida com EJS (`2★`).
+  - **[vale-bi](https://github.com/ALEXSANDER2002/vale-bi)**: projeto em TypeScript.
+  - **[restau](https://github.com/ALEXSANDER2002/restau)**: aplicação web em TypeScript.
+  - **[curso](https://github.com/ALEXSANDER2002/curso)**: exercícios e projetos práticos em Java.
+
+</details>
 
 ---
 
