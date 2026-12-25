@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Alexsander Carvalho — Engenharia da Computação &amp; Desenvolvedor Full Stack">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="60%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363d" opacity="0.7"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="200" rx="16" fill="url(#bg)"/>
+  <rect width="900" height="200" rx="16" fill="url(#dots)"/>
+  <rect width="900" height="200" rx="16" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="899" height="199" rx="15.5" fill="none" stroke="#30363d"/>
+
+  <!-- Status pill -->
+  <rect x="44" y="38" width="228" height="26" rx="13" fill="#161b22" stroke="#30363d"/>
+  <circle cx="59" cy="51" r="4" fill="#3fb950"/>
+  <text x="71" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c9d1d9">Marabá, PA · UNIFESSPA</text>
+
+  <!-- Name -->
+  <text x="44" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#f0f6fc" letter-spacing="-0.8">Alexsander Carvalho</text>
+
+  <!-- Subtitle -->
+  <text x="44" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#8b949e">Engenharia da Computação  ·  Desenvolvedor Full Stack</text>
+
+  <!-- Stack tags -->
+  <text x="44" y="169" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#58a6ff">TypeScript  ·  Next.js  ·  React Native  ·  Node.js</text>
+
+  <!-- Minimal terminal badge on right -->
+  <rect x="654" y="52" width="202" height="96" rx="10" fill="#0d1117" fill-opacity="0.85" stroke="#30363d"/>
+  <circle cx="672" cy="70" r="3.5" fill="#ff5f56"/>
+  <circle cx="685" cy="70" r="3.5" fill="#ffbd2e"/>
+  <circle cx="698" cy="70" r="3.5" fill="#27c93f"/>
+  <text x="670" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e">$ whoami</text>
+  <text x="670" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#7ee787">&gt; full_stack_dev</text>
+  <text x="670" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#58a6ff">&gt; open_to_collab: true</text>
+</svg>
