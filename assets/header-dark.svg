@@ -18,56 +18,34 @@
       .t3 { animation: twinkleC 5.9s ease-in-out infinite; }
     </style>
 
-    <!-- Ultra dark night sky -->
+    <!-- Pure deep dark background -->
     <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#010206"/>
-      <stop offset="50%" stop-color="#040712"/>
-      <stop offset="100%" stop-color="#000002"/>
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="50%" stop-color="#060608"/>
+      <stop offset="100%" stop-color="#000000"/>
     </linearGradient>
-
-    <!-- Very subtle deep-space nebula -->
-    <radialGradient id="nebula1" cx="78%" cy="38%" r="45%">
-      <stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.22"/>
-      <stop offset="60%" stop-color="#0f172a" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="nebula2" cx="22%" cy="85%" r="40%">
-      <stop offset="0%" stop-color="#312e81" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
 
     <!-- Shooting star trail -->
     <linearGradient id="meteor" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0.85"/>
     </linearGradient>
 
-    <!-- Soft glow for bright stars -->
+    <!-- Soft white glow for bright stars -->
     <filter id="starGlow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feGaussianBlur stdDeviation="2" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#818cf8"/>
-    </linearGradient>
-
-    <clipPath id="rounded">
-      <rect width="1200" height="320" rx="18"/>
-    </clipPath>
   </defs>
 
-  <g clip-path="url(#rounded)">
+  <g>
     <rect width="1200" height="320" fill="url(#sky)"/>
-    <rect width="1200" height="320" fill="url(#nebula1)"/>
-    <rect width="1200" height="320" fill="url(#nebula2)"/>
 
     <!-- Tiny distant stars -->
-    <g fill="#e2e8f0">
+    <g fill="#e5e7eb">
       <circle cx="42" cy="36" r="0.8" opacity="0.45"/>
       <circle cx="96" cy="78" r="1.0" opacity="0.6"/>
       <circle cx="148" cy="24" r="0.9" opacity="0.5"/>
@@ -121,41 +99,36 @@
       <circle cx="38" cy="212" r="1.0" opacity="0.52"/>
     </g>
 
-    <!-- Twinkling medium & bright stars -->
+    <!-- Twinkling medium & bright stars (neutral white/silver) -->
     <g filter="url(#starGlow)">
       <circle class="t1" cx="176" cy="48" r="1.6" fill="#ffffff"/>
-      <circle class="t2" cx="412" cy="44" r="1.5" fill="#bae6fd"/>
+      <circle class="t2" cx="412" cy="44" r="1.5" fill="#e5e7eb"/>
       <circle class="t3" cx="614" cy="56" r="1.7" fill="#ffffff"/>
-      <circle class="t1" cx="758" cy="96" r="1.8" fill="#e0f2fe"/>
+      <circle class="t1" cx="758" cy="96" r="1.8" fill="#f4f4f5"/>
       <circle class="t2" cx="892" cy="48" r="1.9" fill="#ffffff"/>
-      <circle class="t3" cx="1044" cy="94" r="1.8" fill="#c7d2fe"/>
+      <circle class="t3" cx="1044" cy="94" r="1.8" fill="#e4e4e7"/>
       <circle class="t1" cx="1126" cy="144" r="1.7" fill="#ffffff"/>
-      <circle class="t2" cx="958" cy="162" r="2.0" fill="#bae6fd"/>
+      <circle class="t2" cx="958" cy="162" r="2.0" fill="#f4f4f5"/>
       <circle class="t3" cx="828" cy="222" r="1.6" fill="#ffffff"/>
-      <circle class="t1" cx="1016" cy="242" r="1.8" fill="#e0f2fe"/>
-      <circle class="t2" cx="688" cy="238" r="1.5" fill="#c7d2fe"/>
+      <circle class="t1" cx="1016" cy="242" r="1.8" fill="#e5e7eb"/>
+      <circle class="t2" cx="688" cy="238" r="1.5" fill="#d4d4d8"/>
       <circle class="t3" cx="246" cy="284" r="1.5" fill="#ffffff"/>
-      <circle class="t1" cx="536" cy="286" r="1.6" fill="#bae6fd"/>
+      <circle class="t1" cx="536" cy="286" r="1.6" fill="#e5e7eb"/>
     </g>
 
-    <!-- Minimal constellation lines on the right -->
-    <g stroke="#93c5fd" stroke-opacity="0.18" stroke-width="1" fill="none">
+    <!-- Minimal constellation lines on the right (neutral gray) -->
+    <g stroke="#d4d4d8" stroke-opacity="0.16" stroke-width="1" fill="none">
       <polyline points="892,48 958,162 1044,94 1126,144 1016,242 958,162 828,222"/>
     </g>
 
-    <!-- Subtle shooting stars -->
+    <!-- Subtle shooting star -->
     <line x1="930" y1="34" x2="1018" y2="62" stroke="url(#meteor)" stroke-width="1.2" stroke-linecap="round" opacity="0.65"/>
     <circle cx="1018" cy="62" r="1.6" fill="#ffffff" filter="url(#starGlow)"/>
 
-    <!-- Clean dark horizon line -->
-    <line x1="0" y1="319" x2="1200" y2="319" stroke="#1e293b" stroke-width="1"/>
-
-    <!-- Typography -->
-    <text x="72" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#f8fafc" letter-spacing="-1.2">Alexsander Carvalho</text>
-    <rect x="72" y="158" width="120" height="3.5" rx="1.75" fill="url(#accent)"/>
-    <text x="72" y="199" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#cbd5e1">Engenharia da Computação  ·  Desenvolvedor Full Stack</text>
-    <text x="72" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7dd3fc">UNIFESSPA  ·  Marabá, PA  ·  TypeScript, Next.js, React Native, Node.js</text>
+    <!-- Typography (pure monochrome) -->
+    <text x="72" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff" letter-spacing="-1.2">Alexsander Carvalho</text>
+    <rect x="72" y="158" width="120" height="3" fill="#ffffff" opacity="0.85"/>
+    <text x="72" y="199" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#d4d4d8">Engenharia da Computação  ·  Desenvolvedor Full Stack</text>
+    <text x="72" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#a1a1aa">UNIFESSPA  ·  Marabá, PA  ·  TypeScript, Next.js, React Native, Node.js</text>
   </g>
-
-  <rect x="0.5" y="0.5" width="1199" height="319" rx="17.5" fill="none" stroke="#1e293b" stroke-width="1"/>
 </svg>

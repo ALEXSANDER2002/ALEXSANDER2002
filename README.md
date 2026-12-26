@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/header-stars.svg" alt="Alexsander Carvalho" />
+<img width="100%" src="./assets/header-dark.svg" alt="Alexsander Carvalho" />
 
 <br />
 <br />
