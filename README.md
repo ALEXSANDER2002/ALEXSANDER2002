@@ -1,100 +1,99 @@
-<div align="center">
+<img width="100%" src="./assets/header.svg" alt="Alexsander Carvalho" />
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d4ff&height=150&section=header&text=Alexsander%20Carvalho&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Engenharia%20da%20Computa%C3%A7%C3%A3o%20%7C%20Full%20Stack&descAlignY=64&descSize=15" alt="Alexsander Carvalho" />
+<br />
+<br />
 
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=4000&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=UNIFESSPA+%7C+Marab%C3%A1%2C+PA;TypeScript+%7C+Next.js+%7C+React+Native+%7C+Node.js)](https://github.com/ALEXSANDER2002)
+## Olá, eu sou o Alexsander!
 
-  <p>
-    <a href="https://www.linkedin.com/in/alexsander2002" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-    </a>
-    <a href="https://github.com/ALEXSANDER2002" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=ffffff" alt="GitHub" />
-    </a>
-    <a href="https://github.com/ALEXSANDER2002?tab=repositories" target="_blank">
-      <img src="https://img.shields.io/badge/Reposit%C3%B3rios-0d1117?style=flat-square&logo=git&logoColor=F05032" alt="Repositórios" />
-    </a>
-    <img src="https://img.shields.io/github/followers/ALEXSANDER2002?label=Seguidores&style=flat-square&color=1f6feb&logo=github" alt="Seguidores" />
-    <img src="https://komarev.com/ghpvc/?username=ALEXSANDER2002&label=Visitas&color=1f6feb&style=flat-square" alt="Visitas" />
-  </p>
+Estudante de **Engenharia da Computação na UNIFESSPA** (Marabá, PA). Desenvolvo aplicações web e mobile com **TypeScript**, **Next.js**, **React Native** e **Node.js**.
 
-  <p>
-    <sub>
-      <a href="#sobre">Sobre</a> &nbsp;·&nbsp;
-      <a href="#tecnologias">Tecnologias</a> &nbsp;·&nbsp;
-      <a href="#projetos">Projetos</a> &nbsp;·&nbsp;
-      <a href="#estat%C3%ADsticas">Estatísticas</a>
-    </sub>
-  </p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/alexsander2002" target="_blank">
+    <img align="left" alt="LinkedIn" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" />
+  </a>
+  <a href="https://github.com/ALEXSANDER2002" target="_blank">
+    <img align="left" alt="GitHub" width="28px" src="https://skillicons.dev/icons?i=github" />
+  </a>
+  <a href="https://github.com/ALEXSANDER2002?tab=repositories" target="_blank">
+    <img align="left" alt="Repositórios" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+  </a>
+</p>
 
-</div>
+<br />
+<br />
+
+### Linguagens e Tecnologias
+
+<p align="left">
+  <img alt="TypeScript" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />&nbsp;&nbsp;
+  <img alt="JavaScript" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />&nbsp;&nbsp;
+  <img alt="Java" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />&nbsp;&nbsp;
+  <img alt="Python" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />&nbsp;&nbsp;
+  <img alt="C" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />&nbsp;&nbsp;
+  <img alt="HTML5" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />&nbsp;&nbsp;
+  <img alt="CSS3" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
+</p>
+
+### Frameworks e Ferramentas
+
+<p align="left">
+  <img alt="Next.js" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />&nbsp;&nbsp;
+  <img alt="React Native" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />&nbsp;&nbsp;
+  <img alt="Node.js" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />&nbsp;&nbsp;
+  <img alt="MySQL" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />&nbsp;&nbsp;
+  <img alt="Docker" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />&nbsp;&nbsp;
+  <img alt="Git" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />&nbsp;&nbsp;
+  <img alt="VS Code" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
+</p>
 
 <br />
 
-## Sobre
+---
 
-Estudante de **Engenharia da Computação na UNIFESSPA** (Marabá, PA), desenvolvendo aplicações web e mobile com **TypeScript**, **Next.js**, **React Native** e **Node.js**.
-
-<br />
-
-## Tecnologias
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=ts,js,java,py,c,nextjs,react,nodejs,html,css,mysql,docker,git,github,vscode&perline=8" alt="Tecnologias e ferramentas" height="90" />
-
-</div>
-
-<br />
-
-## Projetos
-
-<div align="center">
+### Projetos em Destaque
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/ALEXSANDER2002/restaurante-universitario">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=restaurante-universitario&theme=tokyonight&hide_border=true" alt="restaurante-universitario" />
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=restaurante-universitario&bg_color=0D1117&title_color=FFFFFF&icon_color=58A6FF&text_color=C9D1D9&hide_border=true" alt="restaurante-universitario" />
       </a>
       <br />
       <a href="https://alexsander2002.github.io/restaurante-universitario/" target="_blank">
-        <img src="https://img.shields.io/badge/Demo-GitHub_Pages-0d1117?style=flat-square&logo=githubpages&logoColor=2ea043" alt="Demo restaurante-universitario" />
+        <img src="https://img.shields.io/badge/Demo-GitHub_Pages-0D1117?style=flat-square&logo=githubpages&logoColor=3FB950" alt="Demo restaurante-universitario" />
       </a>
     </td>
-    <td align="center" width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/ALEXSANDER2002/canaa">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=canaa&theme=tokyonight&hide_border=true" alt="canaa" />
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=canaa&bg_color=0D1117&title_color=FFFFFF&icon_color=58A6FF&text_color=C9D1D9&hide_border=true" alt="canaa" />
       </a>
       <br />
       <a href="https://canaa-zeta.vercel.app" target="_blank">
-        <img src="https://img.shields.io/badge/Demo-Vercel-0d1117?style=flat-square&logo=vercel&logoColor=ffffff" alt="Demo canaa" />
+        <img src="https://img.shields.io/badge/Demo-Vercel-0D1117?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Demo canaa" />
       </a>
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/ALEXSANDER2002/restaurant">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=restaurant&theme=tokyonight&hide_border=true" alt="restaurant" />
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=restaurant&bg_color=0D1117&title_color=FFFFFF&icon_color=58A6FF&text_color=C9D1D9&hide_border=true" alt="restaurant" />
       </a>
       <br />
       <a href="https://restaurant-opal-tau.vercel.app" target="_blank">
-        <img src="https://img.shields.io/badge/Demo-Vercel-0d1117?style=flat-square&logo=vercel&logoColor=ffffff" alt="Demo restaurant" />
+        <img src="https://img.shields.io/badge/Demo-Vercel-0D1117?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Demo restaurant" />
       </a>
     </td>
-    <td align="center" width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/ALEXSANDER2002/caenc">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=caenc&theme=tokyonight&hide_border=true" alt="caenc" />
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALEXSANDER2002&repo=caenc&bg_color=0D1117&title_color=FFFFFF&icon_color=58A6FF&text_color=C9D1D9&hide_border=true" alt="caenc" />
       </a>
       <br />
       <a href="https://caenc.vercel.app" target="_blank">
-        <img src="https://img.shields.io/badge/Demo-Vercel-0d1117?style=flat-square&logo=vercel&logoColor=ffffff" alt="Demo caenc" />
+        <img src="https://img.shields.io/badge/Demo-Vercel-0D1117?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Demo caenc" />
       </a>
     </td>
   </tr>
 </table>
-
-</div>
 
 <details>
   <summary>Mais projetos públicos</summary>
@@ -107,31 +106,17 @@ Estudante de **Engenharia da Computação na UNIFESSPA** (Marabá, PA), desenvol
 
 </details>
 
-<br />
+---
 
-## Estatísticas
+### Estatísticas
 
-<div align="center">
+<p align="left">
+  <img height="160" src="https://github-readme-stats-fast.vercel.app/api?username=ALEXSANDER2002&show_icons=true&include_all_commits=true&title_color=FFFFFF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ALEXSANDER2002&theme=github_dark" alt="Linguagens" />
+</p>
 
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ALEXSANDER2002&theme=tokyonight" alt="Detalhes do perfil" />
-
-  <br />
-
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ALEXSANDER2002&theme=tokyonight" alt="Repositórios por linguagem" />
-  <img height="165" src="https://streak-stats.demolab.com?user=ALEXSANDER2002&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
-
-  <br /><br />
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake.svg" />
-    <img alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake.svg" />
-  </picture>
-
-</div>
-
-<br />
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d4ff&height=70&section=footer" alt="Rodapé" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake.svg" />
+  <img alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake.svg" />
+</picture>
