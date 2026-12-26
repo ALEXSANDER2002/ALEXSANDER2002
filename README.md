@@ -28,7 +28,7 @@
 
   **Linguagens**
   <br />
-  <img src="https://skillicons.dev/icons?i=ts,js,java,py,c" alt="Linguagens" />
+  <img src="https://skillicons.dev/icons?i=ts,js,java,php,py,c" alt="TypeScript, JavaScript, Java, PHP, Python, C" />
 
   <br /><br />
 
