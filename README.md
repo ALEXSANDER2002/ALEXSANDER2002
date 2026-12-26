@@ -3,7 +3,7 @@
 <br />
 <br />
 
-<img align="right" width="330" src="./assets/dev-setup.svg" alt="Setup de programação" />
+<img align="right" width="360" src="./assets/dev-setup-art.jpg" alt="Setup de programação minimalista" />
 
 ## Olá, eu sou o Alexsander!
 
