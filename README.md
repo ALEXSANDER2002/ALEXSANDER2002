@@ -4,32 +4,20 @@
 <br />
 
 <table>
-  <tr>
-    <td width="58%" valign="middle">
-
-## Olá, eu sou o Alexsander!
-
-Estudante de **Engenharia da Computação na UNIFESSPA** (Marabá, PA). Desenvolvo aplicações web e mobile com **TypeScript**, **Next.js**, **React Native** e **Node.js**.
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/alexsander2002" target="_blank">
-    <img alt="LinkedIn" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/ALEXSANDER2002" target="_blank">
-    <img alt="GitHub" width="28px" src="https://skillicons.dev/icons?i=github" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/ALEXSANDER2002?tab=repositories" target="_blank">
-    <img alt="Repositórios" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  </a>
+<tr>
+<td width="58%" valign="middle">
+<h2>Olá, eu sou o Alexsander!</h2>
+<p>Estudante de <b>Engenharia da Computação na UNIFESSPA</b> (Marabá, PA). Desenvolvo aplicações web e mobile com <b>TypeScript</b>, <b>Next.js</b>, <b>React Native</b> e <b>Node.js</b>.</p>
+<p>
+<a href="https://www.linkedin.com/in/alexsander2002" target="_blank"><img alt="LinkedIn" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" /></a>&nbsp;&nbsp;
+<a href="https://github.com/ALEXSANDER2002" target="_blank"><img alt="GitHub" width="28px" src="https://skillicons.dev/icons?i=github" /></a>&nbsp;&nbsp;
+<a href="https://github.com/ALEXSANDER2002?tab=repositories" target="_blank"><img alt="Repositórios" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" /></a>
 </p>
-
-    </td>
-    <td width="42%" align="center" valign="middle">
-      <img width="100%" src="./assets/code.gif" alt="Coding animation" />
-    </td>
-  </tr>
+</td>
+<td width="42%" align="center" valign="middle">
+<img width="100%" src="./assets/code.gif" alt="Coding animation" />
+</td>
+</tr>
 </table>
 
 ---
