@@ -15,7 +15,7 @@
 </p>
 </td>
 <td width="42%" align="center" valign="middle">
-<img width="100%" src="./assets/hacker-dev.jpg" alt="Desenvolvedor no escuro codando" />
+<img width="100%" src="./assets/hacker-setup.jpg" alt="Desenvolvedor no escuro codando" />
 </td>
 </tr>
 </table>
