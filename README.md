@@ -24,7 +24,7 @@
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,100:0d1117&height=2" alt="" />
 
 ## Sobre mim
 
@@ -35,7 +35,7 @@ Sou **Alexsander Carvalho**, estudante de **Engenharia da Computação na UNIFES
 - 📂 Projetos acadêmicos, sistemas web e estudos práticos no GitHub
 - ⚽ Interesses: futebol, animes, filmes e jogos
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,100:0d1117&height=2" alt="" />
 
 ## Redes Sociais e Contato
 
@@ -55,7 +55,7 @@ Sou **Alexsander Carvalho**, estudante de **Engenharia da Computação na UNIFES
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,100:0d1117&height=2" alt="" />
 
 ## Tecnologias e Ferramentas
 
@@ -68,7 +68,7 @@ Sou **Alexsander Carvalho**, estudante de **Engenharia da Computação na UNIFES
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,100:0d1117&height=2" alt="" />
 
 ## Projetos em Destaque
 
@@ -130,14 +130,18 @@ Sou **Alexsander Carvalho**, estudante de **Engenharia da Computação na UNIFES
 
 </details>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,100:0d1117&height=2" alt="" />
 
 ## Estatísticas e Atividade
 
 <div align="center">
 
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=ALEXSANDER2002&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ALEXSANDER2002&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ALEXSANDER2002&theme=tokyonight" alt="Detalhes e contribuições do perfil" />
+
+  <br />
+
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ALEXSANDER2002&theme=tokyonight" alt="Repositórios por linguagem" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ALEXSANDER2002&theme=tokyonight&utcOffset=-3" alt="Horários mais produtivos (UTC-3)" />
 
   <br />
 
@@ -155,7 +159,7 @@ Sou **Alexsander Carvalho**, estudante de **Engenharia da Computação na UNIFES
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,100:0d1117&height=2" alt="" />
 
 ## Frase do Dia
 
