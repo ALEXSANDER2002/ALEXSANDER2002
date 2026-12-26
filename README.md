@@ -3,7 +3,9 @@
 <br />
 <br />
 
-<img align="right" width="350" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Coding animation" />
+<table>
+  <tr>
+    <td width="58%" valign="middle">
 
 ## Olá, eu sou o Alexsander!
 
@@ -11,18 +13,24 @@ Estudante de **Engenharia da Computação na UNIFESSPA** (Marabá, PA). Desenvol
 
 <p align="left">
   <a href="https://www.linkedin.com/in/alexsander2002" target="_blank">
-    <img align="left" alt="LinkedIn" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" />
+    <img alt="LinkedIn" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://github.com/ALEXSANDER2002" target="_blank">
-    <img align="left" alt="GitHub" width="28px" src="https://skillicons.dev/icons?i=github" />
+    <img alt="GitHub" width="28px" src="https://skillicons.dev/icons?i=github" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://github.com/ALEXSANDER2002?tab=repositories" target="_blank">
-    <img align="left" alt="Repositórios" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+    <img alt="Repositórios" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
   </a>
 </p>
 
-<br clear="right" />
-<br />
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img width="100%" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding animation" />
+    </td>
+  </tr>
+</table>
 
 ---
 
