@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/banner.jpg" alt="Alexsander Carvalho" />
+<img width="100%" src="./assets/banner-code.jpg" alt="Alexsander Carvalho" />
 
 <br />
 <br />
