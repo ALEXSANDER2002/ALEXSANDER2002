@@ -22,35 +22,33 @@ Estudante de **Engenharia da Computação na UNIFESSPA** (Marabá, PA). Desenvol
 <br />
 <br />
 
-### Linguagens e Tecnologias
+---
 
-<p align="left">
-  <img alt="TypeScript" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />&nbsp;&nbsp;
-  <img alt="JavaScript" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />&nbsp;&nbsp;
-  <img alt="Java" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />&nbsp;&nbsp;
-  <img alt="Python" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />&nbsp;&nbsp;
-  <img alt="C" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />&nbsp;&nbsp;
-  <img alt="HTML5" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />&nbsp;&nbsp;
-  <img alt="CSS3" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-</p>
+## Tech Stack e Ferramentas
 
-### Frameworks e Ferramentas
+<div align="center">
 
-<p align="left">
-  <img alt="Next.js" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />&nbsp;&nbsp;
-  <img alt="React Native" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />&nbsp;&nbsp;
-  <img alt="Node.js" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />&nbsp;&nbsp;
-  <img alt="MySQL" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />&nbsp;&nbsp;
-  <img alt="Docker" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />&nbsp;&nbsp;
-  <img alt="Git" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />&nbsp;&nbsp;
-  <img alt="VS Code" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
-</p>
+  **Linguagens**
+  <br />
+  <img src="https://skillicons.dev/icons?i=ts,js,java,py,c" alt="Linguagens" />
 
-<br />
+  <br /><br />
+
+  **Web, Mobile e Backend**
+  <br />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,html,css" alt="Web, Mobile e Backend" />
+
+  <br /><br />
+
+  **Banco de Dados e Ferramentas**
+  <br />
+  <img src="https://skillicons.dev/icons?i=mysql,docker,git,github,vscode" alt="Banco de Dados e Ferramentas" />
+
+</div>
 
 ---
 
-### Projetos em Destaque
+## Projetos em Destaque
 
 <table>
   <tr>
@@ -108,15 +106,23 @@ Estudante de **Engenharia da Computação na UNIFESSPA** (Marabá, PA). Desenvol
 
 ---
 
-### Estatísticas
+## Estatísticas no GitHub
 
-<p align="left">
-  <img height="160" src="https://github-readme-stats-fast.vercel.app/api?username=ALEXSANDER2002&show_icons=true&include_all_commits=true&title_color=FFFFFF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ALEXSANDER2002&theme=github_dark" alt="Linguagens" />
-</p>
+<div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake.svg" />
-  <img alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake.svg" />
-</picture>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ALEXSANDER2002&theme=github_dark" alt="Estatísticas do GitHub" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ALEXSANDER2002&theme=github_dark" alt="Repositórios por linguagem" />
+
+  <br />
+
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ALEXSANDER2002&theme=github_dark" alt="Detalhes e contribuições do perfil" />
+
+  <br /><br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake.svg" />
+    <img width="98%" alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake.svg" />
+  </picture>
+
+</div>
