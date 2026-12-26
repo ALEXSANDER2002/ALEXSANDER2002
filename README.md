@@ -3,7 +3,7 @@
 <br />
 <br />
 
-<img align="right" width="360" src="./assets/dev-setup-art.jpg" alt="Setup de programação minimalista" />
+<img align="right" width="350" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Coding animation" />
 
 ## Olá, eu sou o Alexsander!
 
