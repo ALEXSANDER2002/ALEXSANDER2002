@@ -3,6 +3,8 @@
 <br />
 <br />
 
+<img align="right" width="310" src="./assets/coding-illustration.svg" alt="Ilustração animada de programação" />
+
 ## Olá, eu sou o Alexsander!
 
 Estudante de **Engenharia da Computação na UNIFESSPA** (Marabá, PA). Desenvolvo aplicações web e mobile com **TypeScript**, **Next.js**, **React Native** e **Node.js**.
@@ -19,7 +21,7 @@ Estudante de **Engenharia da Computação na UNIFESSPA** (Marabá, PA). Desenvol
   </a>
 </p>
 
-<br />
+<br clear="right" />
 <br />
 
 ---
