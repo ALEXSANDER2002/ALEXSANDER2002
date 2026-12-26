@@ -3,7 +3,7 @@
 <br />
 <br />
 
-<img align="right" width="310" src="./assets/coding-illustration.svg" alt="Ilustração animada de programação" />
+<img align="right" width="330" src="./assets/dev-setup.svg" alt="Setup de programação" />
 
 ## Olá, eu sou o Alexsander!
 
