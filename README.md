@@ -1,76 +1,53 @@
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d4ff&height=170&section=header&text=Alexsander%20Carvalho&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Engenharia%20da%20Computa%C3%A7%C3%A3o%20%7C%20Desenvolvedor%20Full%20Stack&descAlignY=64&descSize=16" alt="Banner de Alexsander Carvalho" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d4ff&height=150&section=header&text=Alexsander%20Carvalho&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Engenharia%20da%20Computa%C3%A7%C3%A3o%20%7C%20Full%20Stack&descAlignY=64&descSize=15" alt="Alexsander Carvalho" />
 
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=4000&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Engenharia+da+Computa%C3%A7%C3%A3o+%40+UNIFESSPA;Desenvolvedor+Full+Stack+em+Marab%C3%A1%2C+PA;TypeScript+%7C+Next.js+%7C+React+Native+%7C+Node.js)](https://github.com/ALEXSANDER2002)
+  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=4000&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=UNIFESSPA+%7C+Marab%C3%A1%2C+PA;TypeScript+%7C+Next.js+%7C+React+Native+%7C+Node.js)](https://github.com/ALEXSANDER2002)
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=ALEXSANDER2002&label=Visitas&color=1f6feb&style=flat-square" alt="Visitas no perfil" />
-    &nbsp;
-    <img src="https://img.shields.io/github/followers/ALEXSANDER2002?label=Seguidores&style=flat-square&color=1f6feb&logo=github" alt="Seguidores no GitHub" />
-    &nbsp;
-    <img src="https://img.shields.io/badge/Marab%C3%A1%2C%20PA-Brasil-2ea043?style=flat-square&logo=googlemaps&logoColor=white" alt="Marabá, PA, Brasil" />
-    &nbsp;
-    <img src="https://img.shields.io/badge/UNIFESSPA-Engenharia%20da%20Computa%C3%A7%C3%A3o-0d1117?style=flat-square" alt="UNIFESSPA Engenharia da Computação" />
+    <a href="https://www.linkedin.com/in/alexsander2002" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/ALEXSANDER2002" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=ffffff" alt="GitHub" />
+    </a>
+    <a href="https://github.com/ALEXSANDER2002?tab=repositories" target="_blank">
+      <img src="https://img.shields.io/badge/Reposit%C3%B3rios-0d1117?style=flat-square&logo=git&logoColor=F05032" alt="Repositórios" />
+    </a>
+    <img src="https://img.shields.io/github/followers/ALEXSANDER2002?label=Seguidores&style=flat-square&color=1f6feb&logo=github" alt="Seguidores" />
+    <img src="https://komarev.com/ghpvc/?username=ALEXSANDER2002&label=Visitas&color=1f6feb&style=flat-square" alt="Visitas" />
   </p>
 
   <p>
-    <a href="#sobre-mim">Sobre</a> ·
-    <a href="#redes-sociais-e-contato">Redes Sociais</a> ·
-    <a href="#tecnologias-e-ferramentas">Tecnologias</a> ·
-    <a href="#projetos-em-destaque">Projetos</a> ·
-    <a href="#estat%C3%ADsticas-e-atividade">Estatísticas</a>
+    <sub>
+      <a href="#sobre">Sobre</a> &nbsp;·&nbsp;
+      <a href="#tecnologias">Tecnologias</a> &nbsp;·&nbsp;
+      <a href="#projetos">Projetos</a> &nbsp;·&nbsp;
+      <a href="#estat%C3%ADsticas">Estatísticas</a>
+    </sub>
   </p>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,100:0d1117&height=2" alt="" />
+<br />
 
-## Sobre mim
+## Sobre
 
-Sou **Alexsander Carvalho**, estudante de **Engenharia da Computação na UNIFESSPA**, em **Marabá, PA**. Trabalho com desenvolvimento web e mobile usando **TypeScript**, **Next.js**, **React Native** e **Node.js**.
+Estudante de **Engenharia da Computação na UNIFESSPA** (Marabá, PA), desenvolvendo aplicações web e mobile com **TypeScript**, **Next.js**, **React Native** e **Node.js**.
 
-- 🎓 Graduação em Engenharia da Computação na UNIFESSPA
-- 💻 Foco em aplicações web e mobile com TypeScript
-- 📂 Projetos acadêmicos, sistemas web e estudos práticos no GitHub
-- ⚽ Interesses: futebol, animes, filmes e jogos
+<br />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,100:0d1117&height=2" alt="" />
-
-## Redes Sociais e Contato
+## Tecnologias
 
 <div align="center">
 
-  <a href="https://www.linkedin.com/in/alexsander2002" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/ALEXSANDER2002" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/ALEXSANDER2002?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/Reposit%C3%B3rios-1f6feb?style=for-the-badge&logo=git&logoColor=white" alt="Repositórios" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=ts,js,java,py,c,nextjs,react,nodejs,html,css,mysql,docker,git,github,vscode&perline=8" alt="Tecnologias e ferramentas" height="90" />
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,100:0d1117&height=2" alt="" />
+<br />
 
-## Tecnologias e Ferramentas
-
-<div align="center">
-
-| Linguagens | Web, Mobile e Backend | Banco e Ferramentas |
-| :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=ts,js,java,py,c&perline=5" alt="TypeScript, JavaScript, Java, Python, C" /> | <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,html,css&perline=5" alt="Next.js, React Native, Node.js, HTML, CSS" /> | <img src="https://skillicons.dev/icons?i=mysql,docker,git,github,vscode&perline=5" alt="MySQL, Docker, Git, GitHub, VS Code" /> |
-| `TypeScript` `JavaScript` `Java` `Python` `C` | `Next.js` `React Native` `Node.js` `HTML` `CSS` | `MySQL` `Docker` `Git` `GitHub` `VS Code` |
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,100:0d1117&height=2" alt="" />
-
-## Projetos em Destaque
+## Projetos
 
 <div align="center">
 
@@ -82,7 +59,7 @@ Sou **Alexsander Carvalho**, estudante de **Engenharia da Computação na UNIFES
       </a>
       <br />
       <a href="https://alexsander2002.github.io/restaurante-universitario/" target="_blank">
-        <img src="https://img.shields.io/badge/Demo_Online-GitHub_Pages-2ea043?style=flat-square&logo=githubpages&logoColor=white" alt="Demo restaurante-universitario" />
+        <img src="https://img.shields.io/badge/Demo-GitHub_Pages-0d1117?style=flat-square&logo=githubpages&logoColor=2ea043" alt="Demo restaurante-universitario" />
       </a>
     </td>
     <td align="center" width="50%">
@@ -91,7 +68,7 @@ Sou **Alexsander Carvalho**, estudante de **Engenharia da Computação na UNIFES
       </a>
       <br />
       <a href="https://canaa-zeta.vercel.app" target="_blank">
-        <img src="https://img.shields.io/badge/Demo_Online-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Demo canaa" />
+        <img src="https://img.shields.io/badge/Demo-Vercel-0d1117?style=flat-square&logo=vercel&logoColor=ffffff" alt="Demo canaa" />
       </a>
     </td>
   </tr>
@@ -102,7 +79,7 @@ Sou **Alexsander Carvalho**, estudante de **Engenharia da Computação na UNIFES
       </a>
       <br />
       <a href="https://restaurant-opal-tau.vercel.app" target="_blank">
-        <img src="https://img.shields.io/badge/Demo_Online-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Demo restaurant" />
+        <img src="https://img.shields.io/badge/Demo-Vercel-0d1117?style=flat-square&logo=vercel&logoColor=ffffff" alt="Demo restaurant" />
       </a>
     </td>
     <td align="center" width="50%">
@@ -111,7 +88,7 @@ Sou **Alexsander Carvalho**, estudante de **Engenharia da Computação na UNIFES
       </a>
       <br />
       <a href="https://caenc.vercel.app" target="_blank">
-        <img src="https://img.shields.io/badge/Demo_Online-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Demo caenc" />
+        <img src="https://img.shields.io/badge/Demo-Vercel-0d1117?style=flat-square&logo=vercel&logoColor=ffffff" alt="Demo caenc" />
       </a>
     </td>
   </tr>
@@ -120,53 +97,41 @@ Sou **Alexsander Carvalho**, estudante de **Engenharia da Computação na UNIFES
 </div>
 
 <details>
-  <summary><b>Ver mais projetos públicos</b></summary>
+  <summary>Mais projetos públicos</summary>
   <br />
 
-  - **[Projeto_Octa](https://github.com/ALEXSANDER2002/Projeto_Octa)**: aplicação web desenvolvida com EJS (`2★`).
-  - **[vale-bi](https://github.com/ALEXSANDER2002/vale-bi)**: projeto em TypeScript.
-  - **[restau](https://github.com/ALEXSANDER2002/restau)**: aplicação web em TypeScript.
-  - **[curso](https://github.com/ALEXSANDER2002/curso)**: exercícios e projetos práticos em Java.
+  - [Projeto_Octa](https://github.com/ALEXSANDER2002/Projeto_Octa) (`EJS`)
+  - [vale-bi](https://github.com/ALEXSANDER2002/vale-bi) (`TypeScript`)
+  - [restau](https://github.com/ALEXSANDER2002/restau) (`TypeScript`)
+  - [curso](https://github.com/ALEXSANDER2002/curso) (`Java`)
 
 </details>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,100:0d1117&height=2" alt="" />
+<br />
 
-## Estatísticas e Atividade
+## Estatísticas
 
 <div align="center">
 
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ALEXSANDER2002&theme=tokyonight" alt="Detalhes e contribuições do perfil" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ALEXSANDER2002&theme=tokyonight" alt="Detalhes do perfil" />
 
   <br />
 
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ALEXSANDER2002&theme=tokyonight" alt="Repositórios por linguagem" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ALEXSANDER2002&theme=tokyonight&utcOffset=-3" alt="Horários mais produtivos (UTC-3)" />
-
-  <br />
-
-  <a href="https://github.com/ALEXSANDER2002">
-    <img src="https://streak-stats.demolab.com?user=ALEXSANDER2002&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
-  </a>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ALEXSANDER2002&theme=tokyonight" alt="Repositórios por linguagem" />
+  <img height="165" src="https://streak-stats.demolab.com?user=ALEXSANDER2002&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 
   <br /><br />
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake.svg" />
-    <img alt="Gráfico de contribuições de ALEXSANDER2002" src="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake.svg" />
+    <img alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/ALEXSANDER2002/ALEXSANDER2002/output/github-contribution-grid-snake.svg" />
   </picture>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,100:0d1117&height=2" alt="" />
-
-## Frase do Dia
+<br />
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Citação de programação" />
-</div>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d4ff&height=90&section=footer" alt="Rodapé" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d4ff&height=70&section=footer" alt="Rodapé" />
 </div>
