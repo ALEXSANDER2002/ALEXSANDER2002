@@ -27,7 +27,7 @@ Estudante de **Engenharia da Computação na UNIFESSPA** (Marabá, PA). Desenvol
 
     </td>
     <td width="42%" align="center" valign="middle">
-      <img width="100%" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding animation" />
+      <img width="100%" src="./assets/code.gif" alt="Coding animation" />
     </td>
   </tr>
 </table>
