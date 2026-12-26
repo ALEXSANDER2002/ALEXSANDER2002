@@ -15,7 +15,7 @@
 </p>
 </td>
 <td width="42%" align="center" valign="middle">
-<img width="100%" src="./assets/coding-dark.gif" alt="Coding animation" />
+<img width="100%" src="./assets/dev-setup-dark.jpg" alt="Setup de programação minimalista" />
 </td>
 </tr>
 </table>
